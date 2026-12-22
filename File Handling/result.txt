@@ -1,0 +1,2 @@
+Roll	Name	S1	S2	S3	S4	S5	Min	Max	Total	Per	  Grade	Result
+1		mk	    98	99	97	96	95	95	99	485		97.0	A	Pass

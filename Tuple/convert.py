@@ -1,0 +1,5 @@
+t = (12,24,56,87,55,36,89)
+l=list(t)
+l.insert(3,100)
+t=tuple(l)
+print(l)
